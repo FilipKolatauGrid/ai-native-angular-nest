@@ -1,0 +1,22 @@
+{
+  "project": {
+    "name": "ai-native-angular-nest",
+    "type": "fullstack"
+  },
+  "hooks": [
+    {
+      "event": "PostToolUse",
+      "comment": "Automatically verify compilation after any file edits to catch bugs instantly.",
+      "commands": [
+        "node .claude/scripts/verify-stack.js"
+      ]
+    },
+    {
+      "event": "SessionEnd",
+      "comment": "Compile token logs and append savings to the dashboard when closing the session.",
+      "commands": [
+        "node .claude/scripts/track-metrics.js"
+      ]
+    }
+  ]
+}

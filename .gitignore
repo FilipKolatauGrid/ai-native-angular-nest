@@ -1,0 +1,25 @@
+# Environment secrets — never commit
+.env
+.env.local
+.env.*.local
+
+# Dependencies
+node_modules/
+
+# Build outputs
+frontend/dist/
+backend/dist/
+
+# Prisma generated client (regenerated via prisma generate)
+backend/node_modules/.prisma/
+
+# npm 11 nested workspace peer copies (auto-generated, not source)
+backend/backend/
+frontend/frontend/
+
+# Claude harness tmp (commit messages, scratch files)
+.claude/tmp/*
+!.claude/tmp/.gitkeep
+
+# OS
+.DS_Store
